@@ -1,0 +1,14 @@
+﻿# Python缓存文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.svms_mysql_key
+.svms_data
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.txt
+*.csv
+*.log
